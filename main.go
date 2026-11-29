@@ -41,7 +41,7 @@ func main() {
 	mux.HandleFunc("GET /health", handleHealth)
 
 	server := &http.Server{
-		Addr:    cfg.HTTPPort,
+		Addr:    ":" + cfg.HTTPPort,
 		Handler: mux,
 	}
 	log.Printf("server is listening on %s", server.Addr)
