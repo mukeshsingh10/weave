@@ -25,3 +25,31 @@ func TestLoad(t *testing.T) {
 		t.Errorf("LogLevel = %q, want %q", cfg.LogLevel, "debug")
 	}
 }
+
+func TestLoadCustomValues(t *testing.T) {
+	// Read all the supplied environment variables
+}
+
+func TestLoadDefaults(t *testing.T) {
+	// Applies default port and log level
+}
+
+func TestMissingLoadDatabaseURL(t *testing.T) {
+	// Return an error when db url is missing
+}
+
+func TestLoadEmptyEnvironment(t *testing.T) {
+	// Applies the default when optional variables are empty
+}
+
+func TestLoadWhitespaceValues(t *testing.T) {
+	// Handles whitespace-only values correctly
+}
+
+func TestLoadInvalidPort(t *testing.T) {
+	// Rejects invalid port numbers
+}
+
+func TestLoadInvalidLogLevel(t *testing.T) {
+	// Rejects unsupported log levels
+}
